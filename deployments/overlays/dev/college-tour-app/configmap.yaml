@@ -1,0 +1,14 @@
+# Color reference: #2ECC71 (Green), #3498DB (Blue), #E74C3C (Red), #F39C12 (Orange),
+#                  #9B59B6 (Purple), #1ABC9C (Turquoise), #34495E (Dark Gray), #E67E22 (Carrot)
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  labels:
+    app: college-tour-app
+  name: env-college-tour-app
+data:
+  greeting.message: "Hello Developer! 123"
+  page.description: "This is your development environment"
+  background.color: "#E74C3C"
+  environment.name: "DEV"
+

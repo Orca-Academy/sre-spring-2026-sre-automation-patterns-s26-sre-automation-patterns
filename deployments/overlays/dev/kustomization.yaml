@@ -1,0 +1,6 @@
+resources:
+  - ../../base/college-tour-app
+#  - ../../base/college-tour-database
+
+patches:
+  - path: college-tour-app/configmap.yaml

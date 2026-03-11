@@ -1,0 +1,2 @@
+# Kubernetes Namespaces
+Namespaces are a cluster-wide resource, refer to the excellent documentation from Kubernetes themselves: https://kubernetes.io/docs/tasks/administer-cluster/namespaces-walkthrough/#create-new-namespaces

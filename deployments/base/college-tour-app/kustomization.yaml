@@ -1,0 +1,7 @@
+resources:
+  - deployment.yaml
+  - route.yaml
+  - service.yaml
+  - params-configmap.yaml
+  - nginx-configmap.yaml
+#  - nightly-scaler.yaml

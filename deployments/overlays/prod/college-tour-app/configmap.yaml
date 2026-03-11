@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  labels:
+    app: college-tour-app
+  name: env-college-tour-app
+data:
+  greeting.message: "Hello Production!"
+  page.description: "Welcome to the production environment"
+  background.color: "#E74C3C"
+  environment.name: "PRODUCTION"
+

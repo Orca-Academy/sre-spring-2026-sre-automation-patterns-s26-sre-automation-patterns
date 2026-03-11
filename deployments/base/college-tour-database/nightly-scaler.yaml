@@ -1,0 +1,16 @@
+# This object is here to save costs by shutting down this database during the night and weekends.
+apiVersion: keda.sh/v1alpha1
+kind: ScaledObject
+metadata:
+  name: nightly-database-scaler
+spec:
+  minReplicaCount: 0
+  scaleTargetRef:
+    name: college-tour-db
+  triggers:
+    - metadata:
+        desiredReplicas: '1'
+        end: 0 16 * * 1-5
+        start: 0 8 * * 1-5
+        timezone: Local
+      type: cron

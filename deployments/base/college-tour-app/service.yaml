@@ -1,0 +1,19 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: college-tour-service
+  labels:
+    app: college-tour-service
+    app.kubernetes.io/component: college-tour-service
+    app.kubernetes.io/instance: college-tour-service
+    app.kubernetes.io/part-of: college-tour
+    app.openshift.io/runtime-version: latest
+spec:
+  selector:
+    app: college-tour-app
+  ports:
+  - name: 8080-tcp
+    protocol: TCP
+    port: 8080
+    targetPort: 8080
+
